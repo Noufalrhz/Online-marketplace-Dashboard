@@ -10,7 +10,7 @@ import RouteNav from "@/components/RouteNav";
 async function fetchProducts(q: string): Promise<ProductsResponse> {
   const base =
     typeof window === "undefined"
-      ? "http://localhost:3000" // server-side (dev)
+      ? process.env.NEXT_PUBLIC_BASE_URL ?? "" // server-side (dev)
       : "";
   const res = await fetch(`${base}/api/products?` + q, { cache: "no-store" });
   if (!res.ok) throw new Error("Failed to load");
