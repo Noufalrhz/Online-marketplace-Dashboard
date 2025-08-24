@@ -1,0 +1,1 @@
+export type Product={id:string;title:string;brand:string;price:number;image:string;businessTypes:string[];category:string;subCategory:string;inStock:boolean;createdAt:string;};export type Counts={categories:Record<string,number>;subCategories:Record<string,number>;};export type ProductsResponse={page:number;limit:number;total:number;pages:number;items:Product[];counts:Counts;};

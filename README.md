@@ -1,0 +1,1 @@
+# Procure — Product List (Mock Static Data)\n\nRun: npm install && npm run dev\n\n- Static dataset: data/products.json\n- API: /api/products with filters, counts, pagination\n- UI: Hero, Sidebar, Grid, Pagination, Clients, Footer\n

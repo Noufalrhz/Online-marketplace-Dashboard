@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "1",
+    "title": "Safety Half Mask Model 1000",
+    "brand": "Uvex",
+    "price": 2506,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Retail"
+    ],
+    "category": "Safety",
+    "subCategory": "Helmets",
+    "inStock": false,
+    "createdAt": "2025-03-13T12:43:16Z"
+  },
+  {
+    "id": "2",
+    "title": "Safety Half Mask Model 1001",
+    "brand": "3M",
+    "price": 2291,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Automotive"
+    ],
+    "category": "Safety",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2024-12-14T23:57:20Z"
+  },
+  {
+    "id": "3",
+    "title": "Power Tools Cut-Resistant Model 1002",
+    "brand": "Honeywell",
+    "price": 4179,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Industrial"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Cut-Resistant",
+    "inStock": true,
+    "createdAt": "2025-06-25T00:08:37Z"
+  },
+  {
+    "id": "4",
+    "title": "Head Protection Nitrile Gloves Model 1003",
+    "brand": "3M",
+    "price": 1259,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Industrial"
+    ],
+    "category": "Respirators",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-08-07T12:19:49Z"
+  },
+  {
+    "id": "5",
+    "title": "Hand Gloves Helmets Model 1004",
+    "brand": "3M",
+    "price": 3600,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Automotive"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2024-11-23T18:13:56Z"
+  },
+  {
+    "id": "6",
+    "title": "Safety Half Mask Model 1005",
+    "brand": "Honeywell",
+    "price": 2870,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Retail",
+      "Industrial"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2024-10-04T10:50:42Z"
+  },
+  {
+    "id": "7",
+    "title": "Respirators Full Mask Model 1006",
+    "brand": "Uvex",
+    "price": 3410,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Oil & Gas"
+    ],
+    "category": "Safety",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-01-28T22:46:23Z"
+  },
+  {
+    "id": "8",
+    "title": "Head Protection Full Mask Model 1007",
+    "brand": "Bosch",
+    "price": 3608,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Full Mask",
+    "inStock": true,
+    "createdAt": "2024-10-01T01:22:06Z"
+  },
+  {
+    "id": "9",
+    "title": "Safety Full Mask Model 1008",
+    "brand": "3M",
+    "price": 3084,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Industrial"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-04-24T04:18:26Z"
+  },
+  {
+    "id": "10",
+    "title": "Head Protection Cut-Resistant Model 1009",
+    "brand": "Bosch",
+    "price": 4258,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Retail"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2024-11-07T06:38:39Z"
+  },
+  {
+    "id": "11",
+    "title": "Power Tools Cut-Resistant Model 1010",
+    "brand": "Knipex",
+    "price": 3771,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Retail"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Cut-Resistant",
+    "inStock": false,
+    "createdAt": "2025-08-06T02:09:40Z"
+  },
+  {
+    "id": "12",
+    "title": "Safety Full Mask Model 1011",
+    "brand": "Honeywell",
+    "price": 3958,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Industrial"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-01-30T21:36:52Z"
+  },
+  {
+    "id": "13",
+    "title": "Respirators Helmets Model 1012",
+    "brand": "3M",
+    "price": 1438,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Oil & Gas"
+    ],
+    "category": "Respirators",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-06-23T23:10:50Z"
+  },
+  {
+    "id": "14",
+    "title": "Hand Gloves Half Mask Model 1013",
+    "brand": "Uvex",
+    "price": 4600,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Automotive",
+      "Industrial"
+    ],
+    "category": "Respirators",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-06-26T00:45:09Z"
+  },
+  {
+    "id": "15",
+    "title": "Respirators Full Mask Model 1014",
+    "brand": "Knipex",
+    "price": 4844,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Automotive"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-04-05T10:05:30Z"
+  },
+  {
+    "id": "16",
+    "title": "Respirators Full Mask Model 1015",
+    "brand": "3M",
+    "price": 2473,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Industrial"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-01-29T12:08:11Z"
+  },
+  {
+    "id": "17",
+    "title": "Head Protection Full Mask Model 1016",
+    "brand": "Bosch",
+    "price": 5003,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Automotive"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Cut-Resistant",
+    "inStock": true,
+    "createdAt": "2024-08-28T15:12:59Z"
+  },
+  {
+    "id": "18",
+    "title": "Power Tools Full Mask Model 1017",
+    "brand": "Uvex",
+    "price": 3768,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Automotive"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-07-30T12:33:11Z"
+  },
+  {
+    "id": "19",
+    "title": "Respirators Half Mask Model 1018",
+    "brand": "Knipex",
+    "price": 5037,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Retail",
+      "Automotive"
+    ],
+    "category": "Safety",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-08-01T12:34:28Z"
+  },
+  {
+    "id": "20",
+    "title": "Head Protection Half Mask Model 1019",
+    "brand": "3M",
+    "price": 3206,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Retail",
+      "Automotive"
+    ],
+    "category": "Respirators",
+    "subCategory": "Cut-Resistant",
+    "inStock": true,
+    "createdAt": "2025-07-04T00:04:55Z"
+  },
+  {
+    "id": "21",
+    "title": "Power Tools Helmets Model 1020",
+    "brand": "Bosch",
+    "price": 2490,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Retail"
+    ],
+    "category": "Safety",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-04-08T19:01:30Z"
+  },
+  {
+    "id": "22",
+    "title": "Hand Gloves Cut-Resistant Model 1021",
+    "brand": "Bosch",
+    "price": 943,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Industrial"
+    ],
+    "category": "Respirators",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-06-11T12:26:32Z"
+  },
+  {
+    "id": "23",
+    "title": "Power Tools Cut-Resistant Model 1022",
+    "brand": "Honeywell",
+    "price": 3956,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Medical"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2024-09-23T20:57:44Z"
+  },
+  {
+    "id": "24",
+    "title": "Power Tools Half Mask Model 1023",
+    "brand": "3M",
+    "price": 4928,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Retail",
+      "Industrial"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Cut-Resistant",
+    "inStock": true,
+    "createdAt": "2025-06-02T09:02:54Z"
+  },
+  {
+    "id": "25",
+    "title": "Hand Gloves Half Mask Model 1024",
+    "brand": "Honeywell",
+    "price": 3604,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Medical"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2024-11-13T16:30:53Z"
+  },
+  {
+    "id": "26",
+    "title": "Power Tools Cut-Resistant Model 1025",
+    "brand": "Honeywell",
+    "price": 2055,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Retail",
+      "Industrial"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Helmets",
+    "inStock": false,
+    "createdAt": "2025-04-24T14:18:32Z"
+  },
+  {
+    "id": "27",
+    "title": "Safety Half Mask Model 1026",
+    "brand": "Knipex",
+    "price": 4405,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Retail",
+      "Automotive"
+    ],
+    "category": "Safety",
+    "subCategory": "Helmets",
+    "inStock": false,
+    "createdAt": "2025-06-13T05:18:12Z"
+  },
+  {
+    "id": "28",
+    "title": "Safety Helmets Model 1027",
+    "brand": "3M",
+    "price": 2426,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Automotive",
+      "Industrial"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2024-12-26T20:15:49Z"
+  },
+  {
+    "id": "29",
+    "title": "Safety Cut-Resistant Model 1028",
+    "brand": "Knipex",
+    "price": 5130,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Construction"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2025-03-23T16:19:34Z"
+  },
+  {
+    "id": "30",
+    "title": "Head Protection Nitrile Gloves Model 1029",
+    "brand": "Bosch",
+    "price": 3090,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Industrial"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-07-26T22:28:42Z"
+  },
+  {
+    "id": "31",
+    "title": "Power Tools Full Mask Model 1030",
+    "brand": "Knipex",
+    "price": 2672,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Industrial"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2025-03-07T05:08:29Z"
+  },
+  {
+    "id": "32",
+    "title": "Power Tools Nitrile Gloves Model 1031",
+    "brand": "Knipex",
+    "price": 4833,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Automotive"
+    ],
+    "category": "Respirators",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-07-03T05:38:01Z"
+  },
+  {
+    "id": "33",
+    "title": "Respirators Half Mask Model 1032",
+    "brand": "3M",
+    "price": 5032,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Construction"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Full Mask",
+    "inStock": true,
+    "createdAt": "2025-06-06T07:39:11Z"
+  },
+  {
+    "id": "34",
+    "title": "Respirators Helmets Model 1033",
+    "brand": "Bosch",
+    "price": 2557,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Industrial"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Nitrile Gloves",
+    "inStock": false,
+    "createdAt": "2025-04-16T20:20:43Z"
+  },
+  {
+    "id": "35",
+    "title": "Head Protection Nitrile Gloves Model 1034",
+    "brand": "Honeywell",
+    "price": 4119,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Oil & Gas"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2024-09-15T10:10:10Z"
+  },
+  {
+    "id": "36",
+    "title": "Head Protection Helmets Model 1035",
+    "brand": "3M",
+    "price": 3524,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Retail",
+      "Automotive"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Full Mask",
+    "inStock": false,
+    "createdAt": "2025-04-04T18:31:09Z"
+  },
+  {
+    "id": "37",
+    "title": "Safety Nitrile Gloves Model 1036",
+    "brand": "Honeywell",
+    "price": 2544,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Automotive"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2024-08-29T20:34:24Z"
+  },
+  {
+    "id": "38",
+    "title": "Head Protection Full Mask Model 1037",
+    "brand": "Honeywell",
+    "price": 3877,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Retail"
+    ],
+    "category": "Respirators",
+    "subCategory": "Cut-Resistant",
+    "inStock": true,
+    "createdAt": "2024-09-22T19:39:26Z"
+  },
+  {
+    "id": "39",
+    "title": "Head Protection Nitrile Gloves Model 1038",
+    "brand": "Honeywell",
+    "price": 1385,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Industrial"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Full Mask",
+    "inStock": true,
+    "createdAt": "2025-02-26T14:58:50Z"
+  },
+  {
+    "id": "40",
+    "title": "Respirators Nitrile Gloves Model 1039",
+    "brand": "Honeywell",
+    "price": 2326,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Retail"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2025-07-28T10:16:10Z"
+  },
+  {
+    "id": "41",
+    "title": "Respirators Nitrile Gloves Model 1040",
+    "brand": "Knipex",
+    "price": 3774,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Industrial"
+    ],
+    "category": "Safety",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2025-05-13T06:59:30Z"
+  },
+  {
+    "id": "42",
+    "title": "Safety Half Mask Model 1041",
+    "brand": "Knipex",
+    "price": 4059,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Oil & Gas"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-07-10T11:25:15Z"
+  },
+  {
+    "id": "43",
+    "title": "Hand Gloves Helmets Model 1042",
+    "brand": "Honeywell",
+    "price": 2586,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Oil & Gas"
+    ],
+    "category": "Safety",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-01-27T06:34:53Z"
+  },
+  {
+    "id": "44",
+    "title": "Head Protection Nitrile Gloves Model 1043",
+    "brand": "Bosch",
+    "price": 1073,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Automotive"
+    ],
+    "category": "Safety",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2024-12-08T09:25:31Z"
+  },
+  {
+    "id": "45",
+    "title": "Hand Gloves Nitrile Gloves Model 1044",
+    "brand": "Bosch",
+    "price": 2922,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Retail"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Cut-Resistant",
+    "inStock": true,
+    "createdAt": "2024-09-07T18:33:36Z"
+  },
+  {
+    "id": "46",
+    "title": "Head Protection Helmets Model 1045",
+    "brand": "Knipex",
+    "price": 2965,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Automotive",
+      "Industrial"
+    ],
+    "category": "Respirators",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2024-10-23T05:30:52Z"
+  },
+  {
+    "id": "47",
+    "title": "Power Tools Helmets Model 1046",
+    "brand": "Uvex",
+    "price": 4309,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Oil & Gas"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2024-09-08T09:42:13Z"
+  },
+  {
+    "id": "48",
+    "title": "Head Protection Half Mask Model 1047",
+    "brand": "Uvex",
+    "price": 4722,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Industrial"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2025-06-08T01:17:32Z"
+  },
+  {
+    "id": "49",
+    "title": "Head Protection Half Mask Model 1048",
+    "brand": "3M",
+    "price": 2505,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Automotive",
+      "Industrial"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Cut-Resistant",
+    "inStock": true,
+    "createdAt": "2025-01-12T19:40:33Z"
+  },
+  {
+    "id": "50",
+    "title": "Head Protection Cut-Resistant Model 1049",
+    "brand": "Bosch",
+    "price": 3773,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Retail"
+    ],
+    "category": "Safety",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-05-31T09:34:13Z"
+  },
+  {
+    "id": "51",
+    "title": "Head Protection Helmets Model 1050",
+    "brand": "Bosch",
+    "price": 911,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Retail",
+      "Industrial"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Full Mask",
+    "inStock": true,
+    "createdAt": "2024-12-08T03:02:32Z"
+  },
+  {
+    "id": "52",
+    "title": "Power Tools Helmets Model 1051",
+    "brand": "Knipex",
+    "price": 3099,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Automotive"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Cut-Resistant",
+    "inStock": true,
+    "createdAt": "2025-01-23T14:46:51Z"
+  },
+  {
+    "id": "53",
+    "title": "Hand Gloves Full Mask Model 1052",
+    "brand": "Bosch",
+    "price": 4186,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Retail"
+    ],
+    "category": "Respirators",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-05-23T11:23:04Z"
+  },
+  {
+    "id": "54",
+    "title": "Respirators Cut-Resistant Model 1053",
+    "brand": "3M",
+    "price": 2840,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Construction"
+    ],
+    "category": "Respirators",
+    "subCategory": "Helmets",
+    "inStock": false,
+    "createdAt": "2025-06-26T19:28:26Z"
+  },
+  {
+    "id": "55",
+    "title": "Head Protection Cut-Resistant Model 1054",
+    "brand": "Honeywell",
+    "price": 2252,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Medical"
+    ],
+    "category": "Respirators",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-07-31T04:57:33Z"
+  },
+  {
+    "id": "56",
+    "title": "Head Protection Cut-Resistant Model 1055",
+    "brand": "Bosch",
+    "price": 5284,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Automotive"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-04-30T10:02:46Z"
+  },
+  {
+    "id": "57",
+    "title": "Hand Gloves Cut-Resistant Model 1056",
+    "brand": "Knipex",
+    "price": 4973,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Retail"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2025-08-13T02:47:12Z"
+  },
+  {
+    "id": "58",
+    "title": "Hand Gloves Nitrile Gloves Model 1057",
+    "brand": "Bosch",
+    "price": 1852,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Automotive",
+      "Retail"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-01-06T12:28:38Z"
+  },
+  {
+    "id": "59",
+    "title": "Power Tools Half Mask Model 1058",
+    "brand": "3M",
+    "price": 4011,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Retail"
+    ],
+    "category": "Safety",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2025-06-03T04:30:03Z"
+  },
+  {
+    "id": "60",
+    "title": "Hand Gloves Nitrile Gloves Model 1059",
+    "brand": "Uvex",
+    "price": 3605,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Medical"
+    ],
+    "category": "Safety",
+    "subCategory": "Cut-Resistant",
+    "inStock": false,
+    "createdAt": "2025-01-26T21:34:04Z"
+  },
+  {
+    "id": "61",
+    "title": "Safety Nitrile Gloves Model 1060",
+    "brand": "Honeywell",
+    "price": 1062,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Retail",
+      "Industrial"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-05-23T17:55:03Z"
+  },
+  {
+    "id": "62",
+    "title": "Head Protection Cut-Resistant Model 1061",
+    "brand": "3M",
+    "price": 5120,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Oil & Gas"
+    ],
+    "category": "Respirators",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2024-12-31T13:21:39Z"
+  },
+  {
+    "id": "63",
+    "title": "Safety Full Mask Model 1062",
+    "brand": "Uvex",
+    "price": 1385,
+    "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43f?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Industrial"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Cut-Resistant",
+    "inStock": true,
+    "createdAt": "2024-11-19T16:53:51Z"
+  },
+  {
+    "id": "64",
+    "title": "Head Protection Half Mask Model 1063",
+    "brand": "Knipex",
+    "price": 2489,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Oil & Gas"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2025-01-16T14:26:38Z"
+  },
+  {
+    "id": "65",
+    "title": "Safety Nitrile Gloves Model 1064",
+    "brand": "Knipex",
+    "price": 4009,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Automotive",
+      "Industrial"
+    ],
+    "category": "Respirators",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2024-10-09T00:38:17Z"
+  },
+  {
+    "id": "66",
+    "title": "Hand Gloves Half Mask Model 1065",
+    "brand": "Bosch",
+    "price": 3467,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Retail"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Full Mask",
+    "inStock": true,
+    "createdAt": "2024-12-14T18:36:54Z"
+  },
+  {
+    "id": "67",
+    "title": "Respirators Helmets Model 1066",
+    "brand": "Knipex",
+    "price": 4460,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Oil & Gas"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2025-05-21T01:08:13Z"
+  },
+  {
+    "id": "68",
+    "title": "Safety Nitrile Gloves Model 1067",
+    "brand": "Bosch",
+    "price": 2497,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Automotive"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Nitrile Gloves",
+    "inStock": false,
+    "createdAt": "2024-09-27T21:51:44Z"
+  },
+  {
+    "id": "69",
+    "title": "Respirators Full Mask Model 1068",
+    "brand": "Bosch",
+    "price": 2237,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Construction"
+    ],
+    "category": "Respirators",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-05-09T02:18:28Z"
+  },
+  {
+    "id": "70",
+    "title": "Power Tools Half Mask Model 1069",
+    "brand": "Knipex",
+    "price": 2065,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Retail"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Cut-Resistant",
+    "inStock": true,
+    "createdAt": "2025-05-23T01:20:10Z"
+  },
+  {
+    "id": "71",
+    "title": "Hand Gloves Cut-Resistant Model 1070",
+    "brand": "Bosch",
+    "price": 641,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Retail"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Full Mask",
+    "inStock": true,
+    "createdAt": "2025-01-10T12:49:36Z"
+  },
+  {
+    "id": "72",
+    "title": "Respirators Cut-Resistant Model 1071",
+    "brand": "Knipex",
+    "price": 4849,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Oil & Gas"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2025-03-01T04:06:19Z"
+  },
+  {
+    "id": "73",
+    "title": "Respirators Nitrile Gloves Model 1072",
+    "brand": "Uvex",
+    "price": 2388,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Retail"
+    ],
+    "category": "Respirators",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2024-11-01T09:11:44Z"
+  },
+  {
+    "id": "74",
+    "title": "Head Protection Full Mask Model 1073",
+    "brand": "Honeywell",
+    "price": 4466,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Automotive"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-07-16T08:20:47Z"
+  },
+  {
+    "id": "75",
+    "title": "Head Protection Nitrile Gloves Model 1074",
+    "brand": "Honeywell",
+    "price": 3456,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800",
+    "businessTypes": [
+      "Construction",
+      "Industrial"
+    ],
+    "category": "Power Tools",
+    "subCategory": "Full Mask",
+    "inStock": true,
+    "createdAt": "2025-08-03T05:05:54Z"
+  },
+  {
+    "id": "76",
+    "title": "Power Tools Nitrile Gloves Model 1075",
+    "brand": "Honeywell",
+    "price": 4521,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Automotive",
+      "Industrial"
+    ],
+    "category": "Respirators",
+    "subCategory": "Cut-Resistant",
+    "inStock": true,
+    "createdAt": "2025-04-14T01:42:29Z"
+  },
+  {
+    "id": "77",
+    "title": "Head Protection Half Mask Model 1076",
+    "brand": "Uvex",
+    "price": 4413,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Medical",
+      "Industrial"
+    ],
+    "category": "Hand Gloves",
+    "subCategory": "Half Mask",
+    "inStock": true,
+    "createdAt": "2024-11-30T19:07:49Z"
+  },
+  {
+    "id": "78",
+    "title": "Safety Full Mask Model 1077",
+    "brand": "Honeywell",
+    "price": 5110,
+    "image": "https://images.unsplash.com/photo-1581093588401-16ec5e1b9fdb?q=80&w=800",
+    "businessTypes": [
+      "Retail",
+      "Industrial"
+    ],
+    "category": "Safety",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2024-12-31T22:01:39Z"
+  },
+  {
+    "id": "79",
+    "title": "Power Tools Helmets Model 1078",
+    "brand": "Honeywell",
+    "price": 4780,
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=800",
+    "businessTypes": [
+      "Medical"
+    ],
+    "category": "Respirators",
+    "subCategory": "Helmets",
+    "inStock": true,
+    "createdAt": "2025-04-27T18:58:03Z"
+  },
+  {
+    "id": "80",
+    "title": "Power Tools Helmets Model 1079",
+    "brand": "3M",
+    "price": 5494,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=800",
+    "businessTypes": [
+      "Oil & Gas",
+      "Retail"
+    ],
+    "category": "Head Protection",
+    "subCategory": "Nitrile Gloves",
+    "inStock": true,
+    "createdAt": "2025-06-24T09:26:22Z"
+  }
+]
